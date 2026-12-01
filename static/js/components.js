@@ -51,7 +51,7 @@ document.addEventListener('alpine:init', () => {
             if (this.isStatic) {
                 // Drop any query string, then append .json. Keep the path
                 // absolute: the pages are in subdirectories of the archive.
-                return path.replace(/\?[^=]*=([^&]*).*$/, '_$1') + '.json';  // archive: ?id=5 -> _5.json
+                return (window.ARCHIVE_PREFIX || '') + path.replace(/\?[^=]*=([^&]*).*$/, '_$1') + '.json';  // archive: ?id=5 -> _5.json
             }
             return path;
         },

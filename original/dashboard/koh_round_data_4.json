@@ -1,0 +1,22 @@
+{
+  "current_round": 432,
+  "latest_round": 432,
+  "round": 4,
+  "challenges": [
+    {
+      "id": 15,
+      "name": "Drone Battle"
+    }
+  ],
+  "teams": [
+    {
+      "id": 785,
+      "name": "TeamH4C",
+      "flag_css": "flag-sprite flag-k flag-_r",
+      "country_name": "South Korea",
+      "scores": {
+        "15": 5
+      }
+    }
+  ]
+}
